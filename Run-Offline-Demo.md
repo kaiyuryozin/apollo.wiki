@@ -30,9 +30,10 @@ bash apollo.sh build_cpu
 bash docker/scripts/dev_into.sh
 ```
 5. 今あなたはローズバックをプレイすることができます：
-
-sudo python docs / demo_guide / rosbag_helper.py demo_2.0.bag #download rosbag
+```
+sudo python docs/demo_guide/rosbag_helper.py demo_2.0.bag #download rosbag
 rosbag play demo_2.0.bag --loop
+```
 --loopオプションを使用すると、rosbagはループ再生モードでバッグを再生し続けることができます。
 
 6. Chromeを開いてlocalhost：8888にアクセスして、Apollo Dreamviewにアクセスして、下の画面を開きます。
